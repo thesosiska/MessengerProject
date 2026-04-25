@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>700</width>
+    <height>450</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Messenger Server Admin</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="usersLabel">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>15</y>
+      <width>180</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Users</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="messagesLabel">
+    <property name="geometry">
+     <rect>
+      <x>240</x>
+      <y>15</y>
+      <width>300</width>
+      <height>25</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Messages</string>
+    </property>
+   </widget>
+   <widget class="QListWidget" name="userListWidget">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>45</y>
+      <width>200</width>
+      <height>320</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QListWidget" name="messageListWidget">
+    <property name="geometry">
+     <rect>
+      <x>240</x>
+      <y>45</y>
+      <width>430</width>
+      <height>320</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="kickButton">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>380</y>
+      <width>95</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Kick</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="banButton">
+    <property name="geometry">
+     <rect>
+      <x>125</x>
+      <y>380</y>
+      <width>95</width>
+      <height>35</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Ban</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="unbanButton">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>370</y>
+      <width>80</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>pardon)</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>700</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
